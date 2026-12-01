@@ -1,0 +1,8 @@
+{
+  "name": "globalscore-live",
+  "version": "1.0.0",
+  "description": "International Live Football Scores & Sports News Portal",
+  "scripts": {
+    "update-news": "node scripts/fetch-sports-news.js"
+  }
+}

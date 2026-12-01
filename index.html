@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlobalScore — Live Football Scores, Fixtures &amp; World Sports News</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span id="current-date">Loading date...</span>
+        <span class="dot">•</span>
+        <span class="live-badge"><span class="pulse"></span> Auto-Refresh 60s</span>
+      </div>
+      <div class="topbar-right">
+        <button id="refresh-scores-btn" class="btn-util">↻ Refresh Scores</button>
+        <button id="theme-toggle" class="btn-util">☀️ Light</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" onclick="selectLeague('all'); return false;">
+        <span class="brand-icon">GS</span>
+        <div>
+          <span class="brand-name">GLOBAL<span>SCORE</span></span>
+          <p class="brand-tag">International Live Football Scores &amp; Breaking Sports News</p>
+        </div>
+      </a>
+      <div class="search-wrap">
+        <input type="search" id="search-input" placeholder="Search team or news..." aria-label="Search" />
+      </div>
+    </div>
+
+    <!-- League Navigation -->
+    <nav class="league-nav">
+      <div class="container">
+        <ul class="league-tabs" id="league-tabs">
+          <li><button class="tab-btn active" data-league="all">All Leagues</button></li>
+          <li><button class="tab-btn" data-league="eng.1">Premier League</button></li>
+          <li><button class="tab-btn" data-league="esp.1">La Liga</button></li>
+          <li><button class="tab-btn" data-league="ita.1">Serie A</button></li>
+          <li><button class="tab-btn" data-league="ger.1">Bundesliga</button></li>
+          <li><button class="tab-btn" data-league="uefa.champions">Champions League</button></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-wrap">
+    <!-- Live Scoreboard Section -->
+    <section class="scoreboard-section">
+      <div class="section-head">
+        <h2>⚽ Live &amp; Today's Matches</h2>
+        <span id="score-status" class="meta-text">Updating...</span>
+      </div>
+      <div id="scoreboard-grid" class="scoreboard-grid">
+        <div class="loading-box">Fetching live international scores...</div>
+      </div>
+    </section>
+
+    <!-- Ad Slot Placeholder (Siap dipasang Adsterra Native Banner) -->
+    <!-- Tempel kode Native Banner Adsterra Anda di sini nanti -->
+
+    <!-- Sports News Section -->
+    <section class="news-section">
+      <div class="section-head">
+        <h2>📰 Latest World Football News</h2>
+        <span id="news-count" class="meta-text">0 articles</span>
+      </div>
+      <div id="news-grid" class="news-grid">
+        <div class="loading-box">Loading latest football news...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year-now">2026</span> <strong>GlobalScore</strong> — International Live Scores &amp; Football News.</p>
+      <p class="meta-text">Live match data powered by public sports feeds • News auto-updated daily.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
