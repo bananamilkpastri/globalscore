@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bananamilkpastri.github.io/globalscore/sitemap.xml
